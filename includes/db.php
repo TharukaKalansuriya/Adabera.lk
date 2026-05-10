@@ -4,9 +4,9 @@ if (session_status() === PHP_SESSION_NONE) {
 }
 
 $host = 'localhost';
-$user = 'root';
-$pass = '1234';
-$db_name = 'adabera';
+$user = '';
+$pass = '';
+$db_name = '';
 
 $conn = new mysqli($host, $user, $pass, $db_name);
 
